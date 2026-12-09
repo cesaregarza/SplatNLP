@@ -1,6 +1,6 @@
 # SplatNLP: constraint-aware set completion + SAE interpretability (Splatoon 3)
 
-[![CI](https://github.com/cesaregarza/SplatNLP/actions/workflows/tests.yml/badge.svg)](https://github.com/cesaregarza/SplatNLP/actions/workflows/tests.yml) [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cesaregarza/SplatNLP/blob/main/notebooks/colab_demo.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cesaregarza/SplatNLP/blob/main/notebooks/colab_demo.ipynb)
 
 SplatNLP frames Splatoon 3 gear building as a public, structured proxy for a
 common ML task: **set completion under hard constraints from partial
@@ -22,16 +22,12 @@ observation**.
   (Run all).
 
 **Quick links**
-- Canonical blog post: [SplatGPT: Set-Based Deep Learning for Splatoon 3 Gear Completion](https://cegarza.com/splatgpt-part-1/)
+- Canonical blog post: [SplatGPT: Set-Based Deep Learning for Splatoon Gear Completion](https://cegarza.com/introducing-splatgpt/)
 - Colab demo (recommended): [`notebooks/colab_demo.ipynb`](notebooks/colab_demo.ipynb)
 - Eval report: [`docs/sendou_tier1_eval_report.md`](docs/sendou_tier1_eval_report.md)
-- Docs index: [`docs/README.md`](docs/README.md)
 - Reviewer guide: [`docs/START_HERE.md`](docs/START_HERE.md)
 - Showcase path: [`docs/SHOWCASE.md`](docs/SHOWCASE.md)
 - Mechinterp workflow: [`docs/mechinterp_workflow.md`](docs/mechinterp_workflow.md)
-- Usage / CLI recipes: [`docs/USAGE.md`](docs/USAGE.md)
-- Security notes: [`docs/SECURITY.md`](docs/SECURITY.md)
-- Training notes (optional): [`docs/TRAINING.md`](docs/TRAINING.md)
 - Project one-pager: [`docs/PROJECT_ONEPAGER.md`](docs/PROJECT_ONEPAGER.md)
 - Resume bullets: [`docs/RESUME_BULLETS.md`](docs/RESUME_BULLETS.md)
 
@@ -168,11 +164,6 @@ better dashboard close to the user’s intent.
    PY
    ```
 
-**Training (optional)**
-- Full training notes: [`docs/TRAINING.md`](docs/TRAINING.md)
-- Longer recipes (serving, eval scripts, CLI examples):
-  [`docs/USAGE.md`](docs/USAGE.md)
-
 **Tests**
 - `poetry run pytest -q`
 
@@ -181,8 +172,7 @@ better dashboard close to the user’s intent.
 - Checkpoints are loaded with `torch.load` (pickle); only load artifacts you
   trust.
 - The FastAPI server is intended for local demos; if you expose it, add auth,
-  rate limiting, and restrict artifact sources. Details:
-  [`docs/SECURITY.md`](docs/SECURITY.md).
+  rate limiting, and restrict artifact sources.
 
 ## License
 
